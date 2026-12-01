@@ -1,0 +1,50 @@
+{
+  "repo": "ASUS-ROG-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "ASUS ROG AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS ROG AMD (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "asus",
+    "rog"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/ASUS/ROG/魔霸5Plus_Strix G17 G713 G15 G513",
+      "slug": "asus-rog-strix-g15-g513-g17-g713-efi",
+      "title_en": "ASUS ROG Strix G15 G513 G17 G713",
+      "folder": "ASUS-ROG-Strix-G15-G513-G17-G713",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/ROG/枪神5_Strix Scar 15 G533QS G733QS",
+      "slug": "asus-rog-strix-scar-15-g533qs-efi",
+      "title_en": "ASUS ROG Strix SCAR 15 G533QS",
+      "folder": "ASUS-ROG-Strix-SCAR-15-G533QS",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/ROG/幻13_Flow X13",
+      "slug": "asus-rog-flow-x13-gv301qc-efi",
+      "title_en": "ASUS ROG Zephyrus 13 Flow X13",
+      "folder": "ASUS-ROG-Zephyrus-13-Flow-X13",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/ROG/幻14_幻15_Zephyrus G14 GA401IV_G15 GA502IV",
+      "slug": "asus-rog-zephyrus-g14-g15-efi",
+      "title_en": "ASUS ROG Zephyrus G14 G15",
+      "folder": "ASUS-ROG-Zephyrus-G14-G15",
+      "version": "1.0.8"
+    }
+  ]
+}
