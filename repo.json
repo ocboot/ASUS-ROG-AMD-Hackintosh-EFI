@@ -4,7 +4,7 @@
   "platform": "AMD",
   "device_type": "Laptop",
   "display_name": "ASUS ROG AMD",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS ROG AMD (4 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for ASUS ROG AMD Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
