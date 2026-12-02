@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **ASUS ROG Strix G15 G513 G17 G713** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Strix-G15-G513-G17-G713-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-g15-g513-g17-g713-efi/)
-- **ASUS ROG Strix SCAR 15 G533QS** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Strix-SCAR-15-G533QS-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-scar-15-g533qs-efi/)
-- **ASUS ROG Zephyrus 13 Flow X13** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Zephyrus-13-Flow-X13-EFI.7z) · [Details](https://ocboot.com/asus-rog-flow-x13-gv301qc-efi/)
-- **ASUS ROG Zephyrus G14 G15** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Zephyrus-G14-G15-EFI.7z) · [Details](https://ocboot.com/asus-rog-zephyrus-g14-g15-efi/)
+- **ASUS ROG Strix G15 G513 G17 G713** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Strix-G15-G513-G17-G713-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-g15-g513-g17-g713-hackintosh-efi/)
+- **ASUS ROG Strix SCAR 15 G533QS** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Strix-SCAR-15-G533QS-EFI.7z) · [Details](https://ocboot.com/asus-rog-strix-scar-15-g533qs-hackintosh-efi/)
+- **ASUS ROG Zephyrus 13 Flow X13** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Zephyrus-13-Flow-X13-EFI.7z) · [Details](https://ocboot.com/asus-rog-flow-x13-gv301qc-hackintosh-efi/)
+- **ASUS ROG Zephyrus G14 G15** — [EFI Download](https://github.com/ocboot/ASUS-ROG-AMD-Hackintosh-EFI/releases/download/latest/ASUS-ROG-Zephyrus-G14-G15-EFI.7z) · [Details](https://ocboot.com/asus-rog-zephyrus-g14-g15-hackintosh-efi/)
 
 ## Installation Guide
 
